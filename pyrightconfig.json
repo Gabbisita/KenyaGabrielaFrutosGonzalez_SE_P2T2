@@ -1,0 +1,16 @@
+{
+  "include": [
+    "**/*.py"
+  ],
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": [
+        "01-adquisicion-conocimiento",
+        "02-representacion-conocimiento",
+        "03-tratamiento-conocimiento",
+        "04-utilizacion-conocimiento"
+      ]
+    }
+  ]
+}
